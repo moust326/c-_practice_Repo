@@ -20,40 +20,50 @@ namespace assignment2_files
 
         private void oprnfile_Click(object sender, EventArgs e)
         {
+            // Declare StreamReader to read data from file
             StreamReader Aqrin;
+
+            // Declare DialogResult to check user selection
             DialogResult result;
+
+            // Show OpenFileDialog
             result = openfile.ShowDialog();
-            if (result == DialogResult.OK)//true
+
+            // Check if user clicked OK
+            if (result == DialogResult.OK)
             {
-                //open the file reading the file reads =
+                // Open the selected file for reading
                 Aqrin = File.OpenText(openfile.FileName);
-                //process
+
+                // Declare string variable to store each line
                 string lines;
+
+                // Read file until the end
                 while (Aqrin.EndOfStream == false)
                 {
+                    // Read one line from file
                     lines = Aqrin.ReadLine();
+
+                    // Check if the line already exists in ListBox
                     if (!listBox1.Items.Contains(lines))
                     {
+                        // Add new line to ListBox
                         listBox1.Items.Add(lines);
                     }
-
                 }
 
-                //close
+                // Close the file after reading
                 Aqrin.Close();
 
-
-
+                // Display success message
+                MessageBox.Show("File opened successfully");
             }
+
+            // Check if user clicked Cancel
             else if (result == DialogResult.Cancel)
             {
-                MessageBox.Show("not open the file");
-            }
-            listBox1.Items.Add(textBox1);
-
-            {
-
-
+                // Display cancel message
+                MessageBox.Show("File not opened");
             }
         }
 
@@ -61,28 +71,28 @@ namespace assignment2_files
         {
             StreamWriter writes;
             DialogResult result;
+
+            // Disable Replace message
+            savefile.OverwritePrompt = false;
+
+            // Show SaveFileDialog
             result = savefile.ShowDialog();
+
             if (result == DialogResult.OK)
             {
-                //open the file _create new file writes
+                // Append new data without deleting old data
                 writes = File.AppendText(savefile.FileName);
 
-                //process
+                // Write TextBox data
                 writes.WriteLine(textBox1.Text);
-                //close
+
+                // Close file
                 writes.Close();
 
+                // Add data to ListBox
+                listBox1.Items.Add(textBox1.Text);
 
-
-                //display textbox data in listbox
-                //listBox1.Items.Add(textBox1.Text);
-
-
-
-            }
-            else if (result == DialogResult.Cancel)
-            {
-                MessageBox.Show("not saved the file");
+                MessageBox.Show("Data saved successfully");
             }
         }
 
