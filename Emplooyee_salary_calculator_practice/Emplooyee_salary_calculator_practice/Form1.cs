@@ -96,10 +96,10 @@ namespace Emplooyee_salary_calculator_practice
 
     private bool ValidateSalary()
         {
-            return basicSalary > 0 &&
-                   overtimeHours >= 0 &&
-                   overtimeHours <= 100 &&
-                   bonus >= 0 &&
+            return basicSalary > 0 ||
+                   overtimeHours >= 0 ||
+                   overtimeHours <= 100 ||
+                   bonus >= 0 ||
                    bonus <= 10000;
         }
 
@@ -130,7 +130,7 @@ namespace Emplooyee_salary_calculator_practice
             lblNetSalary.Text = netSalary.ToString();
         }
 
-        private void AddBonus(ref int salary, int bonus = 100)
+        private void AddBonus(int salary, int bonus = 100)
         {
             salary = salary + bonus;
         }

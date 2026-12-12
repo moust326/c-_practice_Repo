@@ -61,7 +61,7 @@
             this.txtBasicSalary.Location = new System.Drawing.Point(282, 162);
             this.txtBasicSalary.Name = "txtBasicSalary";
             this.txtBasicSalary.Size = new System.Drawing.Size(235, 38);
-            this.txtBasicSalary.TabIndex = 0;
+            this.txtBasicSalary.TabIndex = 1;
             // 
             // txtOvertimeHours
             // 
@@ -69,7 +69,7 @@
             this.txtOvertimeHours.Location = new System.Drawing.Point(282, 215);
             this.txtOvertimeHours.Name = "txtOvertimeHours";
             this.txtOvertimeHours.Size = new System.Drawing.Size(235, 38);
-            this.txtOvertimeHours.TabIndex = 0;
+            this.txtOvertimeHours.TabIndex = 2;
             // 
             // txtBonus
             // 
@@ -77,7 +77,7 @@
             this.txtBonus.Location = new System.Drawing.Point(282, 264);
             this.txtBonus.Name = "txtBonus";
             this.txtBonus.Size = new System.Drawing.Size(235, 38);
-            this.txtBonus.TabIndex = 0;
+            this.txtBonus.TabIndex = 3;
             // 
             // label1
             // 
@@ -126,7 +126,7 @@
             this.lblTax.Location = new System.Drawing.Point(754, 234);
             this.lblTax.Name = "lblTax";
             this.lblTax.Size = new System.Drawing.Size(219, 36);
-            this.lblTax.TabIndex = 1;
+            this.lblTax.TabIndex = 5;
             // 
             // label8
             // 
@@ -145,7 +145,7 @@
             this.btncalculate.Location = new System.Drawing.Point(439, 364);
             this.btncalculate.Name = "btncalculate";
             this.btncalculate.Size = new System.Drawing.Size(181, 52);
-            this.btncalculate.TabIndex = 2;
+            this.btncalculate.TabIndex = 7;
             this.btncalculate.Text = "COMPUTE";
             this.btncalculate.UseVisualStyleBackColor = false;
             this.btncalculate.Click += new System.EventHandler(this.button1_Click);
@@ -199,7 +199,7 @@
             this.lblGrossSalary.Location = new System.Drawing.Point(754, 182);
             this.lblGrossSalary.Name = "lblGrossSalary";
             this.lblGrossSalary.Size = new System.Drawing.Size(219, 32);
-            this.lblGrossSalary.TabIndex = 1;
+            this.lblGrossSalary.TabIndex = 4;
             // 
             // lblNetSalary
             // 
@@ -208,7 +208,7 @@
             this.lblNetSalary.Location = new System.Drawing.Point(754, 287);
             this.lblNetSalary.Name = "lblNetSalary";
             this.lblNetSalary.Size = new System.Drawing.Size(219, 35);
-            this.lblNetSalary.TabIndex = 1;
+            this.lblNetSalary.TabIndex = 6;
             // 
             // Form1
             // 
