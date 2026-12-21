@@ -1,0 +1,11 @@
+C:\Users\HP\Desktop\C#TASKS FILE\sqlcommond_builder\sqlcommond_builder\bin\Debug\sqlcommond_builder.exe.config
+C:\Users\HP\Desktop\C#TASKS FILE\sqlcommond_builder\sqlcommond_builder\bin\Debug\sqlcommond_builder.exe
+C:\Users\HP\Desktop\C#TASKS FILE\sqlcommond_builder\sqlcommond_builder\bin\Debug\sqlcommond_builder.pdb
+C:\Users\HP\Desktop\C#TASKS FILE\sqlcommond_builder\sqlcommond_builder\obj\Debug\sqlcommond_builder.csproj.AssemblyReference.cache
+C:\Users\HP\Desktop\C#TASKS FILE\sqlcommond_builder\sqlcommond_builder\obj\Debug\sqlcommond_builder.Form1.resources
+C:\Users\HP\Desktop\C#TASKS FILE\sqlcommond_builder\sqlcommond_builder\obj\Debug\sqlcommond_builder.Properties.Resources.resources
+C:\Users\HP\Desktop\C#TASKS FILE\sqlcommond_builder\sqlcommond_builder\obj\Debug\sqlcommond_builder.csproj.GenerateResource.cache
+C:\Users\HP\Desktop\C#TASKS FILE\sqlcommond_builder\sqlcommond_builder\obj\Debug\sqlcommond_builder.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\C#TASKS FILE\sqlcommond_builder\sqlcommond_builder\obj\Debug\sqlcommond_builder.exe
+C:\Users\HP\Desktop\C#TASKS FILE\sqlcommond_builder\sqlcommond_builder\obj\Debug\sqlcommond_builder.pdb
+C:\Users\HP\Desktop\C#TASKS FILE\sqlcommond_builder\sqlcommond_builder\obj\Debug\sqlcommond_builder.exe.config

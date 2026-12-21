@@ -1,0 +1,97 @@
+SQL CommandBuilder – Student Management System
+
+1. Project Overview
+
+This project demonstrates the use of ADO.NET SqlCommandBuilder in a C# Windows Forms application connected to Microsoft SQL Server.
+
+The application manages student records in the Students table and demonstrates how SqlCommandBuilder automatically generates SQL commands for INSERT, UPDATE, and DELETE operations.
+
+2. Technologies Used
+
+- C#
+- Windows Forms
+- ADO.NET
+- Microsoft SQL Server
+- SqlConnection
+- SqlDataAdapter
+- SqlCommandBuilder
+- DataTable
+- DataGridView
+
+3. Database Connection
+
+The application connects to SQL Server using the following connection string:
+
+@"Data Source=.\SQLEXPRESS;Initial Catalog=commandBuilder;Integrated Security=True;TrustServerCertificate=True"
+
+Database Name: commandBuilder
+
+Table Name: Students
+
+4. Student Table Fields
+
+- FullName
+- Gender
+- Age
+- Department
+
+5. Main Form Functions
+
+Load Student
+
+Retrieves student records from SQL Server and displays them in the DataGridView.
+
+Add Student
+
+Adds new student information to the DataTable.
+
+Update Student
+
+Allows users to edit existing student records directly in the DataGridView.
+
+Delete Student
+
+Marks the selected student record for deletion.
+
+Save Changes
+
+Saves INSERT, UPDATE, and DELETE operations to the SQL Server database.
+
+6. SqlCommandBuilder Implementation
+
+The application uses SqlDataAdapter and SqlCommandBuilder to automatically generate SQL commands.
+
+adapter = new SqlDataAdapter("SELECT * FROM Students", con);
+
+adapter.MissingSchemaAction = MissingSchemaAction.AddWithKey;
+
+builder = new SqlCommandBuilder(adapter);
+
+SqlCommandBuilder automatically generates three commands:
+
+- InsertCommand
+- UpdateCommand
+- DeleteCommand
+
+7. Saving Changes
+
+The following code saves changes to the database:
+
+dgvStudents.EndEdit();
+adapter.Update(dt);
+
+The SqlDataAdapter executes the generated commands to synchronize changes with SQL Server.
+
+8. Application Workflow
+
+1. Load Student – Retrieves student records.
+2. Add Student – Adds a new student.
+3. Update Student – Edits existing student information.
+4. Delete Student – Removes a selected student.
+5. Save Changes – Commits all pending changes to the database.
+
+9. Conclusion
+
+This project demonstrates how ADO.NET SqlCommandBuilder automatically generates INSERT, UPDATE, and DELETE commands for SqlDataAdapter.
+
+It reduces the need to manually write SQL commands and makes database operations easier to manage in a C# Windows Forms application.
