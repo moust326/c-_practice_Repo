@@ -1,0 +1,11 @@
+C:\Users\HP\Desktop\C#TASKS FILE\assignment_ado_net1\assignment_ado_net1\bin\Debug\assignment_ado_net1.exe.config
+C:\Users\HP\Desktop\C#TASKS FILE\assignment_ado_net1\assignment_ado_net1\bin\Debug\assignment_ado_net1.exe
+C:\Users\HP\Desktop\C#TASKS FILE\assignment_ado_net1\assignment_ado_net1\bin\Debug\assignment_ado_net1.pdb
+C:\Users\HP\Desktop\C#TASKS FILE\assignment_ado_net1\assignment_ado_net1\obj\Debug\assignment_ado_net1.csproj.AssemblyReference.cache
+C:\Users\HP\Desktop\C#TASKS FILE\assignment_ado_net1\assignment_ado_net1\obj\Debug\assignment_ado_net1.Form1.resources
+C:\Users\HP\Desktop\C#TASKS FILE\assignment_ado_net1\assignment_ado_net1\obj\Debug\assignment_ado_net1.Properties.Resources.resources
+C:\Users\HP\Desktop\C#TASKS FILE\assignment_ado_net1\assignment_ado_net1\obj\Debug\assignment_ado_net1.csproj.GenerateResource.cache
+C:\Users\HP\Desktop\C#TASKS FILE\assignment_ado_net1\assignment_ado_net1\obj\Debug\assignment_ado_net1.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\C#TASKS FILE\assignment_ado_net1\assignment_ado_net1\obj\Debug\assignment_ado_net1.exe
+C:\Users\HP\Desktop\C#TASKS FILE\assignment_ado_net1\assignment_ado_net1\obj\Debug\assignment_ado_net1.pdb
+C:\Users\HP\Desktop\C#TASKS FILE\assignment_ado_net1\assignment_ado_net1\obj\Debug\assignment_ado_net1.exe.config
