@@ -1,0 +1,11 @@
+C:\Users\HP\Desktop\C#TASKS FILE\class_work_ado_net\class_work_ado_net\bin\Debug\class_work_ado_net.exe.config
+C:\Users\HP\Desktop\C#TASKS FILE\class_work_ado_net\class_work_ado_net\bin\Debug\class_work_ado_net.exe
+C:\Users\HP\Desktop\C#TASKS FILE\class_work_ado_net\class_work_ado_net\bin\Debug\class_work_ado_net.pdb
+C:\Users\HP\Desktop\C#TASKS FILE\class_work_ado_net\class_work_ado_net\obj\Debug\class_work_ado_net.csproj.AssemblyReference.cache
+C:\Users\HP\Desktop\C#TASKS FILE\class_work_ado_net\class_work_ado_net\obj\Debug\class_work_ado_net.Form1.resources
+C:\Users\HP\Desktop\C#TASKS FILE\class_work_ado_net\class_work_ado_net\obj\Debug\class_work_ado_net.Properties.Resources.resources
+C:\Users\HP\Desktop\C#TASKS FILE\class_work_ado_net\class_work_ado_net\obj\Debug\class_work_ado_net.csproj.GenerateResource.cache
+C:\Users\HP\Desktop\C#TASKS FILE\class_work_ado_net\class_work_ado_net\obj\Debug\class_work_ado_net.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\C#TASKS FILE\class_work_ado_net\class_work_ado_net\obj\Debug\class_work_ado_net.exe
+C:\Users\HP\Desktop\C#TASKS FILE\class_work_ado_net\class_work_ado_net\obj\Debug\class_work_ado_net.pdb
+C:\Users\HP\Desktop\C#TASKS FILE\class_work_ado_net\class_work_ado_net\obj\Debug\class_work_ado_net.exe.config
